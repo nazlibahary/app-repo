@@ -39,7 +39,7 @@ jobs:
           push: true
           tags: ghcr.io/${{ github.repository_owner }}/myapp:${{ github.sha }}
 
-- name: config-repo'daki image etiketini güncelle
+      - name: config-repo'daki image etiketini güncelle
         env:
           CONFIG_REPO_TOKEN: ${{ secrets.CONFIG_REPO_TOKEN }}
         run: |
